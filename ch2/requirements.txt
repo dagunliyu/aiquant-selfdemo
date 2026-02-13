@@ -1,0 +1,5 @@
+pandas
+akshare
+tushare
+requests
+openpyxl
